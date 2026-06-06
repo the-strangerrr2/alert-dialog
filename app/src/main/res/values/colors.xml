@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page_bg">#F5F6FA</color>
+    <color name="title_text">#1D2B3A</color>
+    <color name="body_text">#4A5568</color>
+    <color name="button_color">#2F6B5F</color>
+    <color name="button_pressed">#25574D</color>
+    <color name="result_bg">#FFFFFF</color>
+    <color name="result_stroke">#D9E2EC</color>
+    <color name="brand">#2F6B5F</color>
+</resources>

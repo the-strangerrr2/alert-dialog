@@ -1,0 +1,6 @@
+*.java linguist-language=Java
+*.xml linguist-vendored
+*.gradle linguist-vendored
+gradlew linguist-vendored
+gradlew.bat linguist-vendored
+gradle/wrapper/* linguist-vendored

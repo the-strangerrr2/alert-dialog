@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Alert Dialog</string>
+    <string name="app_title">نمونه Alert Dialog</string>
+    <string name="app_description">در این برنامه چند مدل دیالوگ رایج در اندروید نمایش داده می‌شود.</string>
+    <string name="default_result">هنوز گزینه‌ای انتخاب نشده است.</string>
+    <string name="simple_dialog">نمایش پیام ساده</string>
+    <string name="confirm_dialog">دیالوگ تایید خروج</string>
+    <string name="list_dialog">دیالوگ انتخاب رنگ</string>
+    <string name="input_dialog">دیالوگ ورود نام</string>
+    <string name="reset">پاک کردن نتیجه</string>
+</resources>
